@@ -1,3 +1,16 @@
-.env
-nohup.out
+# OS
 .DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.*
+
+# Logs
+nohup.out
+
+# Node
+node_modules/
